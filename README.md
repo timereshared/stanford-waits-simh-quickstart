@@ -2,7 +2,7 @@
 
 <p align="center">
     <a href="etc/waits-simh.png">
-        <img src="" alt="Screenshot of a WAITS session" width="1280">
+        <img src="etc/waits-simh.png" alt="Screenshot of a WAITS session" width="1280">
     </a>
 </p>
 
