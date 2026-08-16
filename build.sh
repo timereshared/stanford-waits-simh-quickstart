@@ -3,12 +3,12 @@
 # Script to build simh and install disks for WAITS
 
 # Make the directories we will need
+mkdir -p packages               # Upstream sources
 mkdir -p bin                    # Destination for simh binary
 mkdir -p disks                  # Disks for WAITS
 mkdir -p tapes                  # Optional tapes for WAITS
 
 cd packages
-cp sys.dart ../tapes
 
 # Get open-simh and build it, if we have not done so yet
 EXE=pdp10-ka
@@ -51,10 +51,6 @@ echo "Installing boot loader"
 cp ${SOURCE}/[K17,SYS]/SYSTEM.DMP .
 
 cd ..
-echo ""
-
-echo "Loading extra files"
-./bin/${EXE} load.ini
 
 echo 'show version' | ./bin/${EXE}  | grep -qi 'no video support' 
 if [ $? -eq 0 ]

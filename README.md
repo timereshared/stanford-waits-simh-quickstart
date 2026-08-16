@@ -44,7 +44,6 @@ Type `./build.sh`. This will:
 * Clone the open-simh repo under `packages/`
 * Build the open-simh `pdp10-ka` binary
 * Fetch the disk kit from sailing-on-arpanet
-* Install some missing system files into the disk image
 
 This will take around 2-3 minutes and will only need to be done once.
 The virtual disks are stored in `disks/` and take up about 580MB of
